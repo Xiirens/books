@@ -1,0 +1,17 @@
+# Python 3.12, native Apple Silicon. Match the environment used for saved estimators.
+# Install from PyPI, NOT from the CUDA index in the Windows training instructions.
+torch==2.7.1
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface-hub==0.36.2
+safetensors==0.8.0
+numpy==2.3.5
+pandas==3.0.1
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+threadpoolctl==3.7.0
+pymorphy3==2.0.6
+pymorphy3-dicts-ru==2.4.417150.4580142
+razdel==0.5.0
+dawg2-python==0.9.0

@@ -1,0 +1,5 @@
+-r requirements-baseline.txt
+# Install CUDA torch separately using the official index (see README).
+torch==2.7.1
+transformers>=4.45,<5
+safetensors>=0.4
