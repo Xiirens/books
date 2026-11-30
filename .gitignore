@@ -21,3 +21,7 @@ outputs/
 *.safetensors
 *.joblib
 *.log
+/models/
+/data/
+/results/
+/checkpoints/

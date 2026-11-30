@@ -1,0 +1,8 @@
+{
+  "sentence_model": "sentence",
+  "lexical_calibration": "lexical_calibration.json",
+  "window_model": "window",
+  "profile_model": "profile",
+  "profile_bundle": "profile_bundle.json",
+  "profile_metric": "profile_metric.json"
+}
